@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Vanessa Carli - Estudante de Ciência da Computação">
+    <title>Vanessa Carli | Portfólio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-background">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+            <div class="grid-pattern" id="gridPattern"></div>
+        </div>
+
+        <div class="container hero-content">
+            <div class="hero-grid">
+                <div class="hero-left">
+
+                    <h1 class="hero-title gradient-text">Vanessa Carli</h1>
+                    <h2 class="hero-subtitle">Estudante de Ciência da Computação</h2>
+                    <p class="hero-description">
+                        Desenvolvedora com foco em Back-end e tecnologias descentralizadas.
+                        Construindo soluções inovadoras e transformando ideias em projetos reais.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Ver Projetos
+                            <i data-lucide="arrow-down"></i>
+                        </a>
+                        <a href="https://github.com/van-carli" target="_blank" class="btn btn-outline">
+                            <i data-lucide="github"></i>
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/van-carli/" target="_blank" class="btn btn-outline-blue">
+                            <i data-lucide="linkedin"></i>
+                            LinkedIn
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-right">
+                    <div class="decorative-border border-1"></div>
+                    <div class="decorative-border border-2"></div>
+                    <div class="photo-container">
+                        <img src="images/foto_perfil.jpeg" alt="Vanessa Carli">
+                        <div class="photo-placeholder">
+                            <div class="placeholder-icon">
+                                <i data-lucide="code-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-divider"></div>
+        <div class="grid-background" id="aboutGrid"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text-blue">Sobre Mim</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="card card-main">
+                    <div class="about-text">
+                        <p>
+                            Olá! Sou estudante de Ciência da Computação apaixonada por tecnologia e inovação.
+                            Meu foco de estudo é em desenvolvimento backend, onde busco criar sistemas robustos, escaláveis e eficientes.
+                        </p>
+                        <p>
+                            Tenho grande interesse em tecnologias Web3, Cibersegurança e Computação Quântica e busco criar soluções inovadoras com esses conhecimentos.
+                        </p>
+                        <p>
+                            Acredito no poder da tecnologia para transformar vidas e criar impacto positivo na sociedade.
+                            Estou sempre em busca de novos desafios e oportunidades para aprender e crescer.
+                        </p>
+                    </div>
+
+                    <div class="tags-divider"></div>
+                    <div class="tags">
+                        <span class="tag">Backend</span>
+                        <span class="tag">Web3</span>
+                        <span class="tag">Blockchain</span>
+                        <span class="tag">Cibersegurança</span>
+                        <span class="tag">Quantum</span>
+                    </div>
+                </div>
+
+                <div class="about-right">
+                    <div class="card card-info card-blue">
+                        <div class="card-header">
+                            <div class="icon-box icon-blue">
+                                <i data-lucide="rocket"></i>
+                            </div>
+                            <div>
+                                <h3>Formação</h3>
+                                <p>Ciência da Computação @ Inteli</p>
+                                <small>Cursando</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-info card-pink">
+                        <div class="card-header">
+                            <div class="icon-box icon-pink">
+                                <i data-lucide="heart"></i>
+                            </div>
+                            <div>
+                                <h3>Interesses</h3>
+                                <ul class="interests-list">
+                                    <li>• Desenvolvimento Backend</li>
+                                    <li>• Blockchain & Web3</li>
+                                    <li>• APIs & Microserviços</li>
+                                    <li>• Segurança da Informação</li>
+                                    <li>• Computação Quântica</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card card-stats">
+                        <div class="stats-grid">
+                            <div class="stat">
+                                <div class="stat-number gradient-text">10+</div>
+                                <div class="stat-label">Projetos</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number gradient-text-blue">5+</div>
+                                <div class="stat-label">Tecnologias</div>
+                            </div>
+                            <div class="stat">
+                                <div class="stat-number gradient-text-pink">4</div>
+                                <div class="stat-label">Comunidades</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-divider-pink"></div>
+        <div class="blob blob-4"></div>
+        <div class="blob blob-5"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text-rainbow">Projetos em Destaque</h2>
+                <p class="section-description">Confira alguns dos meus projetos mais recentes</p>
+            </div>
+
+            <div class="projects-grid" id="projectsGrid"></div>
+            <div class="view-more">
+                <a href="https://github.com/van-carli" target="_blank" class="btn btn-primary">
+                    <i data-lucide="github"></i>
+                    Ver Perfil Completo no GitHub
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="tech" class="tech-section">
+        <div class="section-divider-blue"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text-blue">Tecnologias</h2>
+                <p class="section-description">Ferramentas e tecnologias que utilizo no dia a dia</p>
+            </div>
+
+            <div class="tech-grid" id="techGrid"></div>
+        </div>
+    </section>
+
+    <!-- Communities Section -->
+    <section id="communities" class="communities-section">
+        <div class="section-divider"></div>
+        <div class="blob blob-6"></div>
+        <div class="blob blob-7"></div>
+
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title gradient-text-pink-purple">Comunidades & Experiências</h2>
+                <p class="section-description">Participação ativa em comunidades tech e grupos de inovação</p>
+            </div>
+
+            <div class="communities-grid" id="communitiesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-divider-blue"></div>
+
+        <div class="container-small">
+            <div class="section-header">
+                <h2 class="section-title gradient-text-rainbow">Contatos</h2>
+            </div>
+
+            <div class="contact-grid">
+                <a href="mailto:vanessa.carli@example.com" class="contact-card card-purple">
+                    <div class="contact-header">
+                        <div class="icon-box icon-purple">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>vanessa.andrade@sou.inteli.edu.br</p>
+                        </div>
+                    </div>
+                </a>
+
+                <div class="contact-card card-blue">
+                    <div class="contact-header">
+                        <div class="icon-box icon-blue">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <div>
+                            <h3>Localização</h3>
+                            <p>São Paulo, Brasil</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card social-card">
+                <h3>Conecte-se Comigo</h3>
+                <div class="social-links">
+                    <a href="https://github.com/van-carli" target="_blank" class="btn btn-outline">
+                        <i data-lucide="github"></i>
+                        GitHub
+                    </a>
+                    <a href="https://www.linkedin.com/in/van-carli/" target="_blank" class="btn btn-outline-blue">
+                        <i data-lucide="linkedin"></i>
+                        LinkedIn
+                    </a>
+                </div>
+            </div>
+
+            <div class="cta-message">
+                <p>Interessado em colaborar ou tem um projeto em mente?</p>
+                <p class="cta-highlight">
+                    Estou sempre disponível para <span class="gradient-text-blue">novas oportunidades</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-divider"></div>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="logo-icon">
+                            <i data-lucide="code-2"></i>
+                        </div>
+                        <span class="gradient-text-blue">VC</span>
+                    </div>
+                    <p>Estudante de Ciência da Computação apaixonada por tecnologia e inovação.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#projects">Projetos</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-quote">
+                    <div class="quote-box">
+                        <i data-lucide="terminal"></i>
+                        <p>"Code is poetry written in logic"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-divider-thin"></div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    © <span id="currentYear"></span> Vanessa Carli. Feito com
+                    <i data-lucide="heart" class="heart-icon"></i>
+                    e muito café
+                </p>
+
+                <div class="footer-social">
+                    <a href="https://github.com/van-carli" target="_blank">GitHub</a>
+                    <span>•</span>
+                    <a href="https://www.linkedin.com/in/van-carli/" target="_blank">LinkedIn</a>
+                    <span>•</span>
+                    <a href="mailto:vanessa.andrade@sou.inteli.edu.br">Email</a>
+                </div>
+            </div>
+
+            <div class="footer-credit">
+                <p>Desenvolvido com HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
