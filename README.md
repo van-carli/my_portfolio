@@ -23,12 +23,10 @@ O desenvolvimento visual do projeto foi baseado em um guia de estilos criado no 
 - Paleta de cores (dark mode com azul, roxo e rosa neon)
 - Escala tipográfica
 - Iconografia
-- Espaçamentos
-- Grid system
-- Componentes visuais
 
 A interface foi pensada para transmitir uma estética tecnológica, moderna e futurista.
 
+**Link para visualizar o guia de estilos:** https://www.figma.com/design/drPnYI9myzdNIQvq960ZTC/Guia-de-estilo---Ponderada-Design?node-id=13-142&t=TvfOvnZwJbgHPLLd-1
 ---
 
 ## ⚙️ Interações Implementadas
