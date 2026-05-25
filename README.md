@@ -101,3 +101,13 @@ Durante o desenvolvimento, foram considerados os seguintes critérios:
 - Navegação intuitiva
 - Reutilização de componentes
 - Organização e manutenção do código
+
+## Imagens do Guia de Estilos
+
+![Capa](images/Capa.png)
+
+![Paleta de cores](images/cores.png)
+
+![Tipografia](images/Tipografia.png)
+
+![Iconografia](images/Iconografia.png)
